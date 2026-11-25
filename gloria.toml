@@ -1,0 +1,9 @@
+id = "Verbum"
+name = "Verbum"
+version = "0.1.0"
+main_exe = "verbum.exe"
+icon = "src-tauri/icons/icon.ico"
+accent = "#6366f1"
+description = "Advanced Windows-native text expander with visual studio, command palette, interactive forms, scripting, and Espanso import."
+needs_webview2 = true
+data_folders = ['%APPDATA%\Verbum']
