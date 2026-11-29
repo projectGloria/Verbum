@@ -55,7 +55,7 @@ jobs:
           cargo test --manifest-path src-tauri/Cargo.toml
           npx tauri build --no-bundle
           New-Item -ItemType Directory -Force -Path stage | Out-Null
-          Copy-Item -Path "src-tauri/target/release/verbum.exe" -Destination "stage/verbum.exe" -Force
+          Copy-Item -Path "src-tauri/target/release/Verbum.exe" -Destination "stage/Verbum.exe" -Force
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
